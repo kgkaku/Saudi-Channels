@@ -1,53 +1,53 @@
 #EXTM3U
-# Playlist generated: 2026-12-17T11:59:24.521404
+# Playlist generated: 2026-12-17T17:40:48.129538
 # By @kgkaku
 
 #EXTINF:-1 tvg-id="2" tvg-name="قناة السعودية – البث المباشر" tvg-logo="https://aloula.faulio.com/storage/mediagallery/89/52/fullhd_e07b4198a85a2bc1b3c0733a71f61dd010dec85d.png" group-title="Aloula Live",قناة السعودية – البث المباشر
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksa1live/ksa1.smil/ksa1publish/ksa1_source/hdntl=exp=1797595167~acl=%2fksa1live%2fksa1.smil%2f*~data=hdntl~hmac=0ac98b90ec56eb323d5a4d0cc05e41924b082c8519c5bb34791527d47a52fea1/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksa1live/ksa1.smil/ksa1publish/ksa1_source/hdntl=exp=1797615649~acl=%2fksa1live%2fksa1.smil%2f*~data=hdntl~hmac=2c5ed2a3f2e8f7a95c53f6fda5cf4614b06c1f65bc08313b55d07c7c52841665/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="1" tvg-name="قناة SBC – البث المباشر" tvg-logo="https://aloula.faulio.com/storage/mediagallery/79/c6/fullhd_946269c528b9c02926a56044d8220afd574b31f7.png" group-title="Aloula Live",قناة SBC – البث المباشر
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/sbclive/sbc.smil/sbcpublish/sbc_source/hdntl=exp=1797595171~acl=%2fsbclive%2fsbc.smil%2f*~data=hdntl~hmac=a44b601144cf1d2a6305bf6380572dab8f17b79c912e137dd96fb9d29ade05a3/chunks_dvr.m3u8
+https://live.kwikmotion.com/sbclive/sbc.smil/sbcpublish/sbc_source/hdntl=exp=1797615653~acl=%2fsbclive%2fsbc.smil%2f*~data=hdntl~hmac=74bbd10e49b0b28cdb0f8dbb167dca543d81a7e4b4c454ae25baabd208f17d0d/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="4" tvg-name="قناة الإخبارية – البث المباشر" tvg-logo="https://aloula.faulio.com/storage/mediagallery/11/78/fullhd_3b55efbef523c3a6d6e45d8c5a2d28b86bdf4117.png" group-title="Aloula Live",قناة الإخبارية – البث المباشر
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/ikhbariyapublish/ikhbariya_source/hdntl=exp=1797595172~acl=%2fikhbariyalive%2fikhbariya.smil%2f*~data=hdntl~hmac=bb358c48709a1f4f152b767b60798878020ae1fca2b23ed49034130b59d60bb6/chunks_dvr.m3u8
+https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/ikhbariyapublish/ikhbariya_source/hdntl=exp=1797615654~acl=%2fikhbariyalive%2fikhbariya.smil%2f*~data=hdntl~hmac=7de3efb7df3e9501af60cdf3ab8f9de87712e99e23d52780a06effc732e7d4b6/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="17" tvg-name="السعودية الآن" tvg-logo="https://aloula.faulio.com/storage/mediagallery/47/4f/fullhd_64167a679b7b2b43aa0e9549a920b50dc01cd531.png" group-title="Aloula Live",السعودية الآن
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksasports4live/ksasports4.smil/ksasports4publish/ksasports4_source/hdntl=exp=1797595172~acl=%2fksasports4live%2fksasports4.smil%2f*~data=hdntl~hmac=bde1321f68d4279c3b204da1b7de3c0de4781a1b34ec9da2120028e3553bf12b/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksasports4live/ksasports4.smil/ksasports4publish/ksasports4_source/hdntl=exp=1797615656~acl=%2fksasports4live%2fksasports4.smil%2f*~data=hdntl~hmac=24fb11a2b6f2012ac5dbb78413b82bfda3b3571a5e1dc0e09283d1c2573c7115/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="3" tvg-name="قناة ذكريات – البث المباشر" tvg-logo="https://aloula.faulio.com/storage/mediagallery/6b/68/fullhd_3d6f5c459718f2c1677f0fdcbc9d413285602b4e.png" group-title="Aloula Live",قناة ذكريات – البث المباشر
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/zikrayatpublish/zikrayat_source/hdntl=exp=1797595173~acl=%2fzikrayatlive%2fzikrayat.smil%2f*~data=hdntl~hmac=2512a0b8f2c3726ab68ebe4d4aefc4a63e48a17f5ede81e340641a7c14b5dc29/chunks_dvr.m3u8
+https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/zikrayatpublish/zikrayat_source/hdntl=exp=1797615656~acl=%2fzikrayatlive%2fzikrayat.smil%2f*~data=hdntl~hmac=c93c7b000767e3b67334732ddee6035c578d6f82adb7973e4f7847712868e57d/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="7" tvg-name="قناة القرآن الكريم – البث المباشر" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" group-title="Aloula Live",قناة القرآن الكريم – البث المباشر
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/ksaquranpublish/ksaquran_source/hdntl=exp=1797595173~acl=%2fksaquranlive%2fksaquran.smil%2f*~data=hdntl~hmac=48e3c69effc53600e58f42011a0167fd6dbfb7ebbf50d96d8328623a0cc26595/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/ksaquranpublish/ksaquran_source/hdntl=exp=1797615657~acl=%2fksaquranlive%2fksaquran.smil%2f*~data=hdntl~hmac=1e14e22f871a93ac1b85fe69452a2d7dc07a58041dffcf9f1cecef9b7f1c2dac/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="6" tvg-name="قناة السنة النبوية – البث المباشر" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="Aloula Live",قناة السنة النبوية – البث المباشر
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/ksasunnapublish/ksasunna_source/hdntl=exp=1797595174~acl=%2fksasunnalive%2fksasunna.smil%2f*~data=hdntl~hmac=3b5de21604a154184c952e441ea62ff8a6318392ba942a8bfcd74078398ae38e/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/ksasunnapublish/ksasunna_source/hdntl=exp=1797615659~acl=%2fksasunnalive%2fksasunna.smil%2f*~data=hdntl~hmac=ae0c71b974dadeccab64f3155ca13ed52de763014ce148093caeb4ea6088f7db/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="9" tvg-name="قناة الرياضية 1" tvg-logo="https://aloula.faulio.com/storage/mediagallery/36/f0/fullhd_7b5a1c62d4c0785dff72d85e41ade22b9478258b.png" group-title="Aloula Live",قناة الرياضية 1
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksasports1live/ksasports1.smil/ksasports1publish/ksasports1_source/hdntl=exp=1797595175~acl=%2fksasports1live%2fksasports1.smil%2f*~data=hdntl~hmac=24542e2f94cb717867c96349e634aee0aa1b488a3872bd1846e9ec7872c8650a/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksasports1live/ksasports1.smil/ksasports1publish/ksasports1_source/hdntl=exp=1797615660~acl=%2fksasports1live%2fksasports1.smil%2f*~data=hdntl~hmac=4f9ee081f4aebea56bc6bf154f052ce78871743ad52183a9f20e12db67231602/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="10" tvg-name="قناة الرياضية 2" tvg-logo="https://aloula.faulio.com/storage/mediagallery/57/09/fullhd_470ef56d4e496e82df1d74aca7edeef597b2e541.png" group-title="Aloula Live",قناة الرياضية 2
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksasports2live/ksasports2.smil/ksasports2publish/ksasports2_source/hdntl=exp=1797595176~acl=%2fksasports2live%2fksasports2.smil%2f*~data=hdntl~hmac=a6158ea60d6be30d324ecd46ca8ae13df1c6d5edf6ff5a9cb4ea66e70d93f21c/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksasports2live/ksasports2.smil/ksasports2publish/ksasports2_source/hdntl=exp=1797615660~acl=%2fksasports2live%2fksasports2.smil%2f*~data=hdntl~hmac=fab8620d4d440e31243247f8dc8cc07f9f2b4912e0d05d0e79346807551562a6/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="16" tvg-name="قناة الرياضية 3" tvg-logo="https://aloula.faulio.com/storage/mediagallery/2d/ee/fullhd_f1d461237592b4d46c44a6f300df1d97051f7c55.png" group-title="Aloula Live",قناة الرياضية 3
 #EXTVLCOPT:http-referrer=https://aloula.sba.sa/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://live.kwikmotion.com/ksasports3live/ksasports3.smil/ksasports3publish/ksasports3_source/hdntl=exp=1797595177~acl=%2fksasports3live%2fksasports3.smil%2f*~data=hdntl~hmac=1e503f83d95236cc0ec01353a0e0c40ba3f81f2f8e8fa74726a2ec2fca68b6fe/chunks_dvr.m3u8
+https://live.kwikmotion.com/ksasports3live/ksasports3.smil/ksasports3publish/ksasports3_source/hdntl=exp=1797615661~acl=%2fksasports3live%2fksasports3.smil%2f*~data=hdntl~hmac=17a88fade6799bfa0dcc7805500300f3605accd550d2a6b4c24d49c76d5a07ea/chunks_dvr.m3u8
