@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:01:35.683534",
+  "generated": "2026-12-31T04:03:38.790604",
   "total_channels": 16,
   "video_channels": 10,
   "channels": [
@@ -10,8 +10,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/89/52/small_e07b4198a85a2bc1b3c0733a71f61dd010dec85d.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/89/52/fullhd_e07b4198a85a2bc1b3c0733a71f61dd010dec85d.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksa1live/ksa1.smil/ksa1publish/ksa1_source/hdntl=exp=1798758088~acl=%2fksa1live%2fksa1.smil%2f*~data=hdntl~hmac=93f46e14206b83e66831782b3eebec00611009a71b0b8fcc31d90da0e5e6a591/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksa1live/ksa1.smil/playlist_dvr.m3u8?hdnts=exp=1798671699~acl=/ksa1live/ksa1.smil/*~hmac=93393540e504c2cdfece58198b95b0dd69196e3ae5e2c6d9c1e9ea9ec7b746ea"
+      "stream_url": "https://live.kwikmotion.com/ksa1live/ksa1.smil/ksa1publish/ksa1_source/hdntl=exp=1798776212~acl=%2fksa1live%2fksa1.smil%2f*~data=hdntl~hmac=b3c1295ca8519ed766a72f3979387cd3d7b5feb3735c332d8e6cdf6b8c344729/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksa1live/ksa1.smil/playlist_dvr.m3u8?hdnts=exp=1798689823~acl=/ksa1live/ksa1.smil/*~hmac=57ab42606b8ba4e6339b0008703780dce5637f833740bf04fc4ec248c6b779f4"
     },
     {
       "id": 1,
@@ -20,8 +20,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/79/c6/small_946269c528b9c02926a56044d8220afd574b31f7.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/79/c6/fullhd_946269c528b9c02926a56044d8220afd574b31f7.png"
       },
-      "stream_url": "https://live.kwikmotion.com/sbclive/sbc.smil/sbcpublish/sbc_source/hdntl=exp=1798758088~acl=%2fsbclive%2fsbc.smil%2f*~data=hdntl~hmac=8642194fbf35f9a27b03fad1ab3a2acb5752c4bfaa54f62b24b059943f0929dd/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/sbclive/sbc.smil/playlist_dvr.m3u8?hdnts=exp=1798671700~acl=/sbclive/sbc.smil/*~hmac=9593ef155f9e5bb5cc5bb70972da1232ea4bb728d48caf8670f582857d8177ae"
+      "stream_url": "https://live.kwikmotion.com/sbclive/sbc.smil/sbcpublish/sbc_source/hdntl=exp=1798776213~acl=%2fsbclive%2fsbc.smil%2f*~data=hdntl~hmac=a75b869216c7b89803c4d40951851467fef96ad03543bd39dbab45eb610571b8/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/sbclive/sbc.smil/playlist_dvr.m3u8?hdnts=exp=1798689824~acl=/sbclive/sbc.smil/*~hmac=98585d78deb777a09d5e0154b4a052d65e2e6e59883207ecc5bb1cebb54c926d"
     },
     {
       "id": 4,
@@ -30,8 +30,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/11/78/small_3b55efbef523c3a6d6e45d8c5a2d28b86bdf4117.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/11/78/fullhd_3b55efbef523c3a6d6e45d8c5a2d28b86bdf4117.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/ikhbariyapublish/ikhbariya_source/hdntl=exp=1798758090~acl=%2fikhbariyalive%2fikhbariya.smil%2f*~data=hdntl~hmac=47f7ae7774427c55917830f09f9fda7299790650270a6d6de97d20c45ab12c99/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/playlist_dvr.m3u8?hdnts=exp=1798671702~acl=/ikhbariyalive/ikhbariya.smil/*~hmac=d35133ef7fe50bf572267e3a490201c647bbdab4c8aaa0f9aafd7856c17758f2"
+      "stream_url": "https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/ikhbariyapublish/ikhbariya_source/hdntl=exp=1798776213~acl=%2fikhbariyalive%2fikhbariya.smil%2f*~data=hdntl~hmac=0951fcb3856a75820fe310a74230b8e0d47ee12c32f4ac73aba45be544e14657/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/playlist_dvr.m3u8?hdnts=exp=1798689825~acl=/ikhbariyalive/ikhbariya.smil/*~hmac=4f2b1889998b1e1e555faa2168ec13d45aad4a83bc388e6be9557006bba5d294"
     },
     {
       "id": 17,
@@ -40,8 +40,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/47/4f/small_64167a679b7b2b43aa0e9549a920b50dc01cd531.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/47/4f/fullhd_64167a679b7b2b43aa0e9549a920b50dc01cd531.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksasports4live/ksasports4.smil/ksasports4publish/ksasports4_source/hdntl=exp=1798758090~acl=%2fksasports4live%2fksasports4.smil%2f*~data=hdntl~hmac=857a8624501b5e25e1ec77c975a840a01fabfdb00b77f7693c211e73ef455058/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksasports4live/ksasports4.smil/playlist_dvr.m3u8?hdnts=exp=1798671702~acl=/ksasports4live/ksasports4.smil/*~hmac=275391e2d74ef99579c76bc4ad2c3a49e78b8217663b6931b314b382e5e0213c"
+      "stream_url": "https://live.kwikmotion.com/ksasports4live/ksasports4.smil/ksasports4publish/ksasports4_source/hdntl=exp=1798776214~acl=%2fksasports4live%2fksasports4.smil%2f*~data=hdntl~hmac=072020d5a04ff9e951c0e76db53285add84d1a6ee511281a75bc467f2c0634de/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksasports4live/ksasports4.smil/playlist_dvr.m3u8?hdnts=exp=1798689826~acl=/ksasports4live/ksasports4.smil/*~hmac=7351a9bb5466cb7a9f6c60c83555064e1584bae621fff42e018bb458b9360e15"
     },
     {
       "id": 3,
@@ -50,8 +50,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/6b/68/small_3d6f5c459718f2c1677f0fdcbc9d413285602b4e.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/6b/68/fullhd_3d6f5c459718f2c1677f0fdcbc9d413285602b4e.png"
       },
-      "stream_url": "https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/zikrayatpublish/zikrayat_source/hdntl=exp=1798758091~acl=%2fzikrayatlive%2fzikrayat.smil%2f*~data=hdntl~hmac=9ed0b2d16af138a1a1969ac3c1605519321bb5f3f3a5f7f5a610016e2ce25931/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/playlist_dvr.m3u8?hdnts=exp=1798671703~acl=/zikrayatlive/zikrayat.smil/*~hmac=67e6f2f036eeb5e5c55c9a6e728129c50ef39681ba3fd7d25bf8d589cc428116"
+      "stream_url": "https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/zikrayatpublish/zikrayat_source/hdntl=exp=1798776214~acl=%2fzikrayatlive%2fzikrayat.smil%2f*~data=hdntl~hmac=6540655cb76b98a7b1eb8d69cdbb6f86923997f583bd8fff556c39e122df896a/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/playlist_dvr.m3u8?hdnts=exp=1798689826~acl=/zikrayatlive/zikrayat.smil/*~hmac=a18aeb545ee377cdd2c5eff1a5c989d79d04adb0e1c4c16cff025b5746bfbde8"
     },
     {
       "id": 7,
@@ -60,8 +60,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/da/6c/small_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/ksaquranpublish/ksaquran_source/hdntl=exp=1798758092~acl=%2fksaquranlive%2fksaquran.smil%2f*~data=hdntl~hmac=9d293c36b36a7f1e94141b35fac52d9985a2595b1dbda2440b808741828ce587/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/playlist_dvr.m3u8?hdnts=exp=1798671703~acl=/ksaquranlive/ksaquran.smil/*~hmac=1a023d65ae579490f25464027b29049d4c22e42c368538c81ff2e2de964c1bac"
+      "stream_url": "https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/ksaquranpublish/ksaquran_source/hdntl=exp=1798776215~acl=%2fksaquranlive%2fksaquran.smil%2f*~data=hdntl~hmac=0d7a1ea79d3f3b521f9ddb87840f74acb9609811d1963fdd64bf1cb23b824797/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/playlist_dvr.m3u8?hdnts=exp=1798689827~acl=/ksaquranlive/ksaquran.smil/*~hmac=968378b2bc6412d0a505cf24dbe99995a8aca4bd57fcb4ae7ca61cd109d5b359"
     },
     {
       "id": 6,
@@ -70,8 +70,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/33/92/small_879e557011826f507a045b4e0b4c3b57ba93edae.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/ksasunnapublish/ksasunna_source/hdntl=exp=1798758092~acl=%2fksasunnalive%2fksasunna.smil%2f*~data=hdntl~hmac=11fd9b6eb292614a0255bb101476beed22b5117ed25f64fc511d12c3671441d7/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/playlist_dvr.m3u8?hdnts=exp=1798671704~acl=/ksasunnalive/ksasunna.smil/*~hmac=87acfc2e1ee310247c2d6dfd7f7a70bfe2cb034fcf117d1265c9a22c8f0fa799"
+      "stream_url": "https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/ksasunnapublish/ksasunna_source/hdntl=exp=1798776216~acl=%2fksasunnalive%2fksasunna.smil%2f*~data=hdntl~hmac=f3722494df0906720483364b503a022485eada79825fb1837531078e3806beac/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/playlist_dvr.m3u8?hdnts=exp=1798689828~acl=/ksasunnalive/ksasunna.smil/*~hmac=2ad953df18e79e36de4d61b17711040215900f7b2a99ea43d02acf74e820e6f6"
     },
     {
       "id": 9,
@@ -80,8 +80,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/36/f0/small_7b5a1c62d4c0785dff72d85e41ade22b9478258b.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/36/f0/fullhd_7b5a1c62d4c0785dff72d85e41ade22b9478258b.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksasports1live/ksasports1.smil/ksasports1publish/ksasports1_source/hdntl=exp=1798758093~acl=%2fksasports1live%2fksasports1.smil%2f*~data=hdntl~hmac=278218908fb9095e932830d2781335bfcb3f5a92566a1b7e6093d94777deafeb/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksasports1live/ksasports1.smil/playlist_dvr.m3u8?hdnts=exp=1798671705~acl=/ksasports1live/ksasports1.smil/*~hmac=ae90084f52ec970375c32e4e2cbd79959c2dde194e320dfcd7cfa59c8df5ccad"
+      "stream_url": "https://live.kwikmotion.com/ksasports1live/ksasports1.smil/ksasports1publish/ksasports1_source/hdntl=exp=1798776216~acl=%2fksasports1live%2fksasports1.smil%2f*~data=hdntl~hmac=179de24bf5d0f827ab7c5002f376a9b05cca6170a4eb85d35b8b53ef8226c39c/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksasports1live/ksasports1.smil/playlist_dvr.m3u8?hdnts=exp=1798689828~acl=/ksasports1live/ksasports1.smil/*~hmac=bffa1e232cbaed6be2e47b9f5d62a98b94b9c7a78a802946d6bb96bbc0b339f1"
     },
     {
       "id": 10,
@@ -90,8 +90,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/57/09/small_470ef56d4e496e82df1d74aca7edeef597b2e541.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/57/09/fullhd_470ef56d4e496e82df1d74aca7edeef597b2e541.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksasports2live/ksasports2.smil/ksasports2publish/ksasports2_source/hdntl=exp=1798758094~acl=%2fksasports2live%2fksasports2.smil%2f*~data=hdntl~hmac=0b90e40da2f43c9065e35a6caa18417f5b23b49d60af2d731d8248e1eba923e3/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksasports2live/ksasports2.smil/playlist_dvr.m3u8?hdnts=exp=1798671705~acl=/ksasports2live/ksasports2.smil/*~hmac=56fccd4ab965a0a0661fe8dbbfa771cfb87038a146faf78b3edd7ca63cb7b22f"
+      "stream_url": "https://live.kwikmotion.com/ksasports2live/ksasports2.smil/ksasports2publish/ksasports2_source/hdntl=exp=1798776217~acl=%2fksasports2live%2fksasports2.smil%2f*~data=hdntl~hmac=49901e80c7e516443e7756d7f353f31e2c8b5649d4b61ef4537039e294302f07/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksasports2live/ksasports2.smil/playlist_dvr.m3u8?hdnts=exp=1798689829~acl=/ksasports2live/ksasports2.smil/*~hmac=450c106095ca87061c2835f37727640092b53603053ffc373f7cfa9396a646d2"
     },
     {
       "id": 16,
@@ -100,8 +100,8 @@
         "small": "https://aloula.faulio.com/storage/mediagallery/2d/ee/small_f1d461237592b4d46c44a6f300df1d97051f7c55.png",
         "full": "https://aloula.faulio.com/storage/mediagallery/2d/ee/fullhd_f1d461237592b4d46c44a6f300df1d97051f7c55.png"
       },
-      "stream_url": "https://live.kwikmotion.com/ksasports3live/ksasports3.smil/ksasports3publish/ksasports3_source/hdntl=exp=1798758095~acl=%2fksasports3live%2fksasports3.smil%2f*~data=hdntl~hmac=856825b618039a36ad531f0060d410099cb60f6d2be974d06ee532cfe19fe445/chunks_dvr.m3u8",
-      "master_playlist": "https://live.kwikmotion.com/ksasports3live/ksasports3.smil/playlist_dvr.m3u8?hdnts=exp=1798671707~acl=/ksasports3live/ksasports3.smil/*~hmac=c542160a79de1e570a2932897fae59c45a12d6ab04bbc99802e766c949c3affc"
+      "stream_url": "https://live.kwikmotion.com/ksasports3live/ksasports3.smil/ksasports3publish/ksasports3_source/hdntl=exp=1798776218~acl=%2fksasports3live%2fksasports3.smil%2f*~data=hdntl~hmac=31a64a0f43bea589387fee86774b7122b6f220d1d1b6feb88bc6fa0c3875b26c/chunks_dvr.m3u8",
+      "master_playlist": "https://live.kwikmotion.com/ksasports3live/ksasports3.smil/playlist_dvr.m3u8?hdnts=exp=1798689830~acl=/ksasports3live/ksasports3.smil/*~hmac=5fb0ad9812c33d958d13a440057d78ae17144920d3739f98bc33226145434202"
     }
   ]
 }
